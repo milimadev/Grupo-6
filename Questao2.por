@@ -26,7 +26,6 @@ programa
  		}
 
  		escreva("\nQuantidade de vogais: ", contador)
- 		leia(letra)
 	}
 }
 /* $$$ Portugol Studio $$$ 
