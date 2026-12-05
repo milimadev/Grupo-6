@@ -1,3 +1,5 @@
+// Feito por Davi Asafe dos Santos Kling
+
 programa
 {
 	inclua biblioteca Texto
@@ -15,17 +17,15 @@ programa
 	
 	funcao inicio()
 	{
-		escreva(inverteCadeia("betin"))
+		escreva(inverteCadeia("teste"))
 	}
-	
-
 }
 /* $$$ Portugol Studio $$$ 
  * 
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 167; 
+ * @POSICAO-CURSOR = 41; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
