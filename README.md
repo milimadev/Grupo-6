@@ -1,5 +1,5 @@
 # Grupo-6
-Repositório do Grupo 6 Lógica da Programação - Full Stack Serratec
+Repositório do Grupo 6 Lógica da Programação - Full Stack Serratec 2026.2
 
 ## Trabalho em Grupo
 
@@ -7,7 +7,7 @@ Repositório do Grupo 6 Lógica da Programação - Full Stack Serratec
 - Questão 02: LEONARDO
 - Questão 03: LEONARDO
 - Questão 04: PEDRO
-- Questão 05: GERAL (DAVI)
+- Questão 05: DAVI
 - Questão 07: CARLOS
 - Questão 08: PEDRO
 - Questão 09: ANA JULIA
