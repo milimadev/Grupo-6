@@ -1,11 +1,12 @@
-programa {
+//Ana Júlia Neiva
+programa{
   funcao inicio() {
     
     inteiro senha, tentativas = 0
     cadeia usuario
 
     faca{
-      escreva("Insira seu nome de usu�rio: ")
+      escreva("Insira seu nome de usuário: ")
       leia(usuario)
       escreva("Digite sua senha: ")
       leia(senha)
