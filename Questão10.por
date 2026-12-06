@@ -17,7 +17,12 @@ programa
 	
 	funcao inicio()
 	{
-		escreva(inverteCadeia("teste"))
+		cadeia texto
+
+		escreva("Digite um texto: ")
+		leia(texto)
+
+		escreva("Texto invertido: ", inverteCadeia(texto))
 	}
 }
 /* $$$ Portugol Studio $$$ 
