@@ -5,7 +5,7 @@ programa
 	funcao inicio()
 	{
 		inteiro vetor[10]
-		inteiro aux
+		inteiro temporario
 
 		para (inteiro i = 0; i < 10; i++)
 		{
@@ -19,9 +19,9 @@ programa
 			{
 				se (vetor[j] > vetor[j + 1])
 				{
-					aux = vetor[j]
+					temporario = vetor[j]
 					vetor[j] = vetor[j + 1]
-					vetor[j + 1] = aux
+					vetor[j + 1] = temporario
 				}
 			}
 		}
