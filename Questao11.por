@@ -1,9 +1,9 @@
 programa
 {
-	//Michele Lima dos Santos
+	// Michele Lima dos Santos
 	
 	inclua biblioteca Matematica --> m
-	inclua biblioteca Util --> u
+	inclua biblioteca Util --> u
 	
 	funcao logico ehPar(inteiro numero)
 	{
@@ -42,8 +42,13 @@ programa
 			{
 				qtd_pares += 1
 				soma_par += vetor[i]
+			}
+			se (qtd_pares == 0)
+			{
+				qtd_pares = qtd_pares
 			}	
 		}
+			
 		media = soma_par / qtd_pares
 		escreva (m.arredondar(media, 2))
 		
@@ -56,7 +61,11 @@ programa
 			{
 				qtd_impares += 1
 				soma_impar += vetor[i]	
-			}	
+			}
+			se (qtd_impares == 0)
+			{
+				qtd_impares = qtd_impares	
+			}
 		}
 		media = soma_impar / qtd_impares
 		escreva (m.arredondar(media, 2))
@@ -68,7 +77,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 39; 
+ * @POSICAO-CURSOR = 15; 
  * @DOBRAMENTO-CODIGO = [7, 18];
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = {vetor, 28, 10, 5}-{qtd_pares, 28, 22, 9}-{qtd_impares, 28, 37, 11}-{soma_par, 29, 7, 8}-{soma_impar, 29, 23, 10}-{media, 29, 41, 5};
