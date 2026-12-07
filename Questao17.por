@@ -1,10 +1,10 @@
 programa {
-  //Ana Júlia Neiva
+  //Ana JÃºlia Neiva
 
   funcao inicio() {
     
     inteiro altura, somaF=0, somaM=0, contF=0, contM=0
-    caracter sexo
+    caracter genero
 
     para(inteiro i=0; i<5; i++)
     {
@@ -15,10 +15,10 @@ programa {
         pare
       }
       
-      escreva("Digite seu sexo (F/M): ")
-      leia(sexo) 
+      escreva("Digite seu genero (F/M): ")
+      leia(genero) 
       
-      se (sexo == 'F' ou sexo == 'f'){
+      se (genero == 'F' ou genero == 'f'){
         somaF = somaF + altura
         contF++
 
@@ -27,7 +27,7 @@ programa {
         contM++
       }
     }
-      escreva("A média de alturas das mulhers é: ", somaF/contF, "\n")
-      escreva("A média de alturas dos homens é: ", somaM/contM, "\n")
+      escreva("A mÃ©dia de alturas das mulhers Ã©: ", somaF/contF, "\n")
+      escreva("A mÃ©dia de alturas dos homens Ã©: ", somaM/contM, "\n")
   }
 }
